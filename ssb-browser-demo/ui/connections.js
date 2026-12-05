@@ -1,5 +1,5 @@
 const pull = require('pull-stream')
-const defaultPrefs = require("../defaultprefs.json")
+const defaultPrefs = require("../peerprefs")
 const localPrefs = require("../localprefs")
 const ssbSingleton = require('ssb-browser-core/ssb-singleton')
 
