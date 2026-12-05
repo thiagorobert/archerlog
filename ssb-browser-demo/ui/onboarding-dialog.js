@@ -1,4 +1,4 @@
-const defaultPrefs = require("../defaultprefs.json")
+const defaultPrefs = require("../peerprefs")
 const helpers = require('./helpers')
 
 Vue.component('onboarding-dialog', {
