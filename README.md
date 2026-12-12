@@ -29,3 +29,7 @@ gateway that supports WebSocket upgrades. The preview supplies the matching
 peer during onboarding and forwards only the SSB WebSocket endpoint; it does
 not start the shell, log server, or production posting scripts. Do not use
 production keys or private data for this preview.
+
+## License
+
+MIT (see [LICENSE](LICENSE)) for the code in this repository, except `ssb-browser-demo/`, which keeps its own license (see `ssb-browser-demo/LICENSE`), and the third-party packages under `ssb-browser-demo/node_modules/`, which keep theirs.
